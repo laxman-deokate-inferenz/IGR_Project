@@ -1,0 +1,14 @@
+﻿{
+  "Name": "1.licenceeTenant - Cha…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "kJ0zlFuzxEK233501vZFPA",
+  "Reference": "XYDNlefXLUawOcBond9NIg/kJ0zlFuzxEK233501vZFPA",
+  "ParentRef": "XYDNlefXLUawOcBond9NIg/CBxEz57MvEaFd2ty-j-i8w",
+  "Created": "2026-11-17T09:19:34.1925796Z",
+  "Updated": "2026-11-17T09:19:34.1925796Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

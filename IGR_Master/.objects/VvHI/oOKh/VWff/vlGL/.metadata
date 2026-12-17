@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Party Number",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "vlGL6OSbFEabFn6Qqy0oog",
+  "Reference": "XYDNlefXLUawOcBond9NIg/vlGL6OSbFEabFn6Qqy0oog",
+  "ParentRef": "XYDNlefXLUawOcBond9NIg/VWfftXYm2UuGcrQ80tS7bQ",
+  "Created": "2026-11-02T17:54:32.0836812Z",
+  "Updated": "2026-11-02T17:54:32.0836812Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

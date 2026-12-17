@@ -1,5 +1,184 @@
 {
   "ActivityBindings": {
+    "FirstRunLibrary.FirstRunLibrary": [
+      {
+        "Type": "Connection",
+        "PublishNullValues": false,
+        "Key": {
+          "Value": "Get_File_or_Folder_Config_DataEntry_ResourceKey",
+          "ValueSource": "Property"
+        },
+        "Values": {
+          "ConnectionId": {
+            "Value": "Get_File_or_Folder_Config_DataEntry",
+            "ValueSource": "Property"
+          }
+        },
+        "Arguments": {
+          "BindingsVersion": {
+            "Value": "2.2",
+            "ValueSource": "Constant"
+          },
+          "Connector": {
+            "Value": "uipath-google-drive",
+            "ValueSource": "Constant"
+          },
+          "UseConnectionService": {
+            "Value": "True",
+            "ValueSource": "Constant"
+          },
+          "CompilerActivityId": {
+            "Value": "GetFileFolderConnections_3",
+            "ValueSource": "Constant"
+          },
+          "CompilerActivityDisplayName": {
+            "Value": "Get File or Folder-Config \u0026 DataEntry",
+            "ValueSource": "Constant"
+          }
+        },
+        "SubBindings": [
+          {
+            "Type": "Property",
+            "PublishNullValues": false,
+            "Key": {
+              "Value": "Get_File_or_Folder_Config_DataEntry_File_or_folder_ResourceKey",
+              "ValueSource": "Property"
+            },
+            "Values": {
+              "FullName": {
+                "Value": "GetFileFolderConnections_3_FileFolderFriendlyName",
+                "ValueSource": "Property"
+              },
+              "ID": {
+                "Value": "GetFileFolderConnections_3_BrowserFileFolderId",
+                "ValueSource": "Property"
+              }
+            },
+            "Arguments": {
+              "BindingsVersion": {
+                "Value": "2.1",
+                "ValueSource": "Constant"
+              },
+              "ActivityName": {
+                "Value": "DisplayName",
+                "ValueSource": "Property"
+              },
+              "ObjectName": {
+                "Value": "CuratedFileAndFolder",
+                "ValueSource": "Constant"
+              },
+              "DisplayLabel": {
+                "Value": "FullName",
+                "ValueSource": "Constant"
+              },
+              "CompilerActivityId": {
+                "Value": "GetFileFolderConnections_3",
+                "ValueSource": "Constant"
+              },
+              "CompilerActivityDisplayName": {
+                "Value": "Get File or Folder-Config \u0026 DataEntry",
+                "ValueSource": "Constant"
+              }
+            },
+            "SubBindings": [],
+            "DefaultValueSource": "Property"
+          },
+          {
+            "Type": "Property",
+            "PublishNullValues": false,
+            "Key": {
+              "Value": "Create_Folder_IGR_Folder_Name_ResourceKey",
+              "ValueSource": "Property"
+            },
+            "Values": {
+              "FullName": {
+                "Value": "CreateFolderConnections_1_BrowserParentFolderFriendlyName",
+                "ValueSource": "Property"
+              },
+              "ID": {
+                "Value": "CreateFolderConnections_1_BrowserParentFolderId",
+                "ValueSource": "Property"
+              }
+            },
+            "Arguments": {
+              "BindingsVersion": {
+                "Value": "2.1",
+                "ValueSource": "Constant"
+              },
+              "ActivityName": {
+                "Value": "DisplayName",
+                "ValueSource": "Property"
+              },
+              "ObjectName": {
+                "Value": "CuratedFolder",
+                "ValueSource": "Constant"
+              },
+              "DisplayLabel": {
+                "Value": "FullName",
+                "ValueSource": "Constant"
+              },
+              "CompilerActivityId": {
+                "Value": "CreateFolderConnections_1",
+                "ValueSource": "Constant"
+              },
+              "CompilerActivityDisplayName": {
+                "Value": "Create Folder-IGR",
+                "ValueSource": "Constant"
+              }
+            },
+            "SubBindings": [],
+            "DefaultValueSource": "Property"
+          },
+          {
+            "Type": "Property",
+            "PublishNullValues": false,
+            "Key": {
+              "Value": "Get_File_or_Folder_Config_DataEntry_File_or_folder_1_ResourceKey",
+              "ValueSource": "Property"
+            },
+            "Values": {
+              "FullName": {
+                "Value": "GetFileFolderConnections_4_FileFolderFriendlyName",
+                "ValueSource": "Property"
+              },
+              "ID": {
+                "Value": "GetFileFolderConnections_4_BrowserFileFolderId",
+                "ValueSource": "Property"
+              }
+            },
+            "Arguments": {
+              "BindingsVersion": {
+                "Value": "2.1",
+                "ValueSource": "Constant"
+              },
+              "ActivityName": {
+                "Value": "DisplayName",
+                "ValueSource": "Property"
+              },
+              "ObjectName": {
+                "Value": "CuratedFileAndFolder",
+                "ValueSource": "Constant"
+              },
+              "DisplayLabel": {
+                "Value": "FullName",
+                "ValueSource": "Constant"
+              },
+              "CompilerActivityId": {
+                "Value": "GetFileFolderConnections_4",
+                "ValueSource": "Constant"
+              },
+              "CompilerActivityDisplayName": {
+                "Value": "Get File or Folder-Config \u0026 DataEntry",
+                "ValueSource": "Constant"
+              }
+            },
+            "SubBindings": [],
+            "DefaultValueSource": "Property"
+          }
+        ],
+        "DefaultValueSource": "Property"
+      }
+    ],
     "UiPath.Activities.System.Jobs.RunJob": [
       {
         "Type": "process",

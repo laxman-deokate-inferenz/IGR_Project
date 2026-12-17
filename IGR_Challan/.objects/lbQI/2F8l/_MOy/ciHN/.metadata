@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Enter Captcha ",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "ciHNND0I5U27D5mcoRolXg",
+  "Reference": "XYDNlefXLUawOcBond9NIg/ciHNND0I5U27D5mcoRolXg",
+  "ParentRef": "XYDNlefXLUawOcBond9NIg/_MOyxuTgokuuTGVGOJ7F8Q",
+  "Created": "2026-12-06T08:44:56.6926014Z",
+  "Updated": "2026-12-06T08:44:56.6926014Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -173,19 +173,19 @@
   <Sequence DisplayName="Property" sap:VirtualizedContainerService.HintSize="794,5907.333333333333" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="strMiddleName" />
-      <Variable x:TypeArguments="x:String" Default="Laxman" Name="strFirstName" />
+      <Variable x:TypeArguments="x:String" Name="strFirstName" />
       <Variable x:TypeArguments="x:String" Name="FilePath" />
       <Variable x:TypeArguments="x:String" Name="strLastName" />
       <Variable x:TypeArguments="p:Document" Name="DOM" />
       <Variable x:TypeArguments="njl:JObject" Name="jsonObect" />
       <Variable x:TypeArguments="x:String" Name="pdfText" />
       <Variable x:TypeArguments="x:String" Name="aiOutput" />
-      <Variable x:TypeArguments="x:String" Default="LAUKIK ISHAAN" Name="strBuildingName" />
-      <Variable x:TypeArguments="x:String" Default="D-404" Name="strFlatNumber" />
+      <Variable x:TypeArguments="x:String" Name="strBuildingName" />
+      <Variable x:TypeArguments="x:String" Name="strFlatNumber" />
       <Variable x:TypeArguments="x:String" Name="strRoad" />
       <Variable x:TypeArguments="x:String" Name="strLocation" />
       <Variable x:TypeArguments="x:String" Name="strCity" />
-      <Variable x:TypeArguments="x:String" Default="15/6" Name="strSurveyNumber" />
+      <Variable x:TypeArguments="x:String" Name="strSurveyNumber" />
       <Variable x:TypeArguments="x:String" Name="strPinCode" />
       <Variable x:TypeArguments="x:String" Name="strVillage" />
       <Variable x:TypeArguments="x:String" Name="Token" />
@@ -197,7 +197,7 @@
       <Variable x:TypeArguments="x:String" Name="TokenMessage" />
       <Variable x:TypeArguments="sd2:DataTable" Name="dtTable" />
       <Variable x:TypeArguments="s:String[]" Name="villageList" />
-      <Variable x:TypeArguments="x:String" Default="Khadakwasla" Name="desiredVillage" />
+      <Variable x:TypeArguments="x:String" Name="desiredVillage" />
       <Variable x:TypeArguments="x:Boolean" Name="isPresent" />
       <Variable x:TypeArguments="x:String" Name="strFileName" />
       <Variable x:TypeArguments="x:String" Name="strSheet1" />

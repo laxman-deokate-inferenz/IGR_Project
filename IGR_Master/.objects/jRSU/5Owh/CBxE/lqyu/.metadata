@@ -1,0 +1,14 @@
+﻿{
+  "Name": "1.licenceeTenant - Bon…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "lqyum78ur0GCwqLt8DV_Ew",
+  "Reference": "XYDNlefXLUawOcBond9NIg/lqyum78ur0GCwqLt8DV_Ew",
+  "ParentRef": "XYDNlefXLUawOcBond9NIg/CBxEz57MvEaFd2ty-j-i8w",
+  "Created": "2026-11-02T13:34:57.4678834Z",
+  "Updated": "2026-11-02T13:34:57.4678834Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -164,8 +164,8 @@ def crop_document(input_path, output_path):
 
 # For testing outside UiPath
 if __name__ == "__main__":
-    input_file  = r"C:\Users\DeokateLaxman\Documents\UiPathAutomation\IGR_Master\Data\Input\00.jpeg"
-    output_file = r"C:\Users\DeokateLaxman\Documents\UiPathAutomation\IGR_Master\Data\Input\21122_cropped.jpeg"
+    input_file  = r"C:\Users\DeokateLaxman\Documents\IGR\Documents\Input\8.jpeg"
+    output_file = r"C:\Users\DeokateLaxman\Documents\IGR\Documents\Input\8.0c.jpeg"
     
     result = crop_document(input_file, output_file)
     print("Result:", result)

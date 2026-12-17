@@ -1,0 +1,6 @@
+{
+  "Name": "FirstRunLibrary",
+  "ProjectType": "Library",
+  "Description": "FirstRunLibrary",
+  "MainFile": "NewActivity.xaml"
+}

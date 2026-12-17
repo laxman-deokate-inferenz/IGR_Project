@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="utf-16"?>
-<ObjectRepositoryTargetData ContentHash="o70c1uJJHEW1lyLNihAWxg" Reference="XYDNlefXLUawOcBond9NIg/JsIf1mQ2IUqcYpoVcNTfoQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<ObjectRepositoryTargetData ContentHash="CngRTQzvi0St9RNqc1X_EA" Reference="XYDNlefXLUawOcBond9NIg/JsIf1mQ2IUqcYpoVcNTfoQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
   <ObjectRepositoryTargetData.Data>
-    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="efilingigr.maharashtra.gov.in/ereg/frmPoliceVerification.aspx" DesignTimeRectangle="43, 292, 266, 38" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tableRow='9' tag='TABLE' /&gt;&lt;webctrl tableRow='1' tag='SPAN' /&gt;" Guid="ce051275-51c2-45ab-b806-8ccbbfc3449a" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Police Verification Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
-      <imageRef attrName="InformativeScreenshot" originalValue="06ffe1a93cdc255dbe7503ecd9cc2645.png" xmlns="">0IOBEiNAapUaig620M94u7g</imageRef>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="efilingigr.maharashtra.gov.in/ereg/frmPoliceVerification.aspx" CVScreenId="67f8d6dd-d696-4c07-9f94-a9fa3657a9a7" CvType="AnyWordGroup" DesignTimeRectangle="133, 335, 374, 27" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tableRow='11' tag='TABLE' /&gt;&lt;webctrl tableRow='1' tag='SPAN' /&gt;" Guid="5ba2391c-8d51-40a7-add8-e76ff034b7bf" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Police Verification Page' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="67f8d6dd-d696-4c07-9f94-a9fa3657a9a7" CvTextArea="801, 401, 196, 28" CvTextArgument="Tenant Details" CvType="Text" DesignTimeRectangle="131, 299, 1451, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='H2' class='' aaname='                         Tenant Details' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Tenant Details' /&gt;" Guid="99a59558-f0ae-4328-9fd8-4a720ff8b1ab" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9aff7e0657cc1e0780dce46be63f0ba7.jpg" xmlns="">0jqC1s4Pm3EaP_nUaAG_Scw</imageRef>
     </TargetAnchorable>
     <x:String x:Key="ActivityType">GetText</x:String>
   </ObjectRepositoryTargetData.Data>

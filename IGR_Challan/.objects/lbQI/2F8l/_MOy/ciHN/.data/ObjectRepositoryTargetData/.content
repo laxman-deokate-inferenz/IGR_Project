@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="uj_z_AXJRkSZTC6IgH42Eg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="pay2igr.igrmaharashtra.gov.in/PTI" DesignTimeRectangle="971, 632, 526, 56" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='captcha_d' tag='INPUT' type='text' class='form-control' placeholder='Enter Captcha' aaname='Enter Captcha *' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' fuzzylevel:aaname='0.0' /&gt;" Guid="3c9cd972-3734-4b88-a079-f954fd79c11f" ScopeSelectorArgument="&lt;html app='msedge.exe' title='PTI' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="552, 557, 401, 146" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Enter Captcha ' parentid='dhc' tag='LABEL' type='' class='col-sm-2 col-md-5 col-form-label' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Enter Captcha *' /&gt;" Guid="62a2ab3c-09d4-4b87-827f-01404380b9e4" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="110563e5febf4f570b2320cd05bf3cf7.jpg" xmlns="">0r-FjmcPGlUKz3SARc_TtuA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Party Details Page(1)",
+  "Type": "Screen",
+  "Id": "tEniwyNr70ugcMaOgvIx3g",
+  "Reference": "XYDNlefXLUawOcBond9NIg/tEniwyNr70ugcMaOgvIx3g",
+  "ParentRef": "XYDNlefXLUawOcBond9NIg/qHWBddUatU-X2OxdhdRwww",
+  "Created": "2026-11-14T18:18:08.362882Z",
+  "Updated": "2026-11-14T18:18:08.362882Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

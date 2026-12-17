@@ -999,9 +999,9 @@ def crop_document(
 
 if __name__ == "__main__":
 
-    input_file = r"C:\Users\DeokateLaxman\Documents\UiPathAutomation\IGR_Master\Data\Input\Screenshot 2026-09-19 025012.jpeg"
+    input_file = r"C:\Users\DeokateLaxman\Documents\IGR\Documents\Input\3.jpeg"
 
-    output_file = r"C:\Users\DeokateLaxman\Documents\UiPathAutomation\IGR_Master\Data\Input\22_cropped.jpeg"
+    output_file = r"C:\Users\DeokateLaxman\Documents\IGR\Documents\Input\3.0c.jpeg"
 
     crop_document(
         input_file,

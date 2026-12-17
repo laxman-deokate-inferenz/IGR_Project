@@ -13,12 +13,10 @@ namespace IGR_Master
     public class DriveFactory
     {
         public UiPath.GSuite.Activities.Api.DriveConnection UnAttended_raservicespune_gmail_com { get; set; }
-        public UiPath.GSuite.Activities.Api.DriveConnection UnAttended_GoogleDrive_Prod { get; set; }
 
         public DriveFactory(ICodedWorkflowsServiceContainer resolver)
         {
             UnAttended_raservicespune_gmail_com = new UiPath.GSuite.Activities.Api.DriveConnection("07d2357f-01e7-423f-b76d-b0c7b72314dd", resolver);
-            UnAttended_GoogleDrive_Prod = new UiPath.GSuite.Activities.Api.DriveConnection("f70f909c-8a3f-4340-934a-764aaaff77f5", resolver);
         }
     }
 

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Party",
+  "Type": "Element",
+  "TaxonomyType": "RadioButton",
+  "Id": "018c8T7o9EKJdsn4PF65aw",
+  "Reference": "XYDNlefXLUawOcBond9NIg/018c8T7o9EKJdsn4PF65aw",
+  "ParentRef": "XYDNlefXLUawOcBond9NIg/tEniwyNr70ugcMaOgvIx3g",
+  "Created": "2026-11-14T18:20:25.8839881Z",
+  "Updated": "2026-11-14T18:20:25.8839881Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

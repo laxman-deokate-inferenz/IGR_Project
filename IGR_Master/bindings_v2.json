@@ -1,0 +1,221 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Content Generation",
+      "activityId": "ConnectorActivity_11",
+      "resource": "Connection",
+      "key": "d4693297-4791-4bb1-aaa4-35a7e05ac10a",
+      "id": "Connectiond4693297-4791-4bb1-aaa4-35a7e05ac10ad4693297-4791-4bb1-aaa4-35a7e05ac10aFalse",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "d4693297-4791-4bb1-aaa4-35a7e05ac10a",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "UseConnectionService": "true",
+        "BindingsVersion": "2.2",
+        "Connector": "uipath-uipath-airdk",
+        "ActivityName": "Content Generation"
+      }
+    },
+    {
+      "activityDisplayName": "Send Email",
+      "activityId": "SendEmailConnections_1",
+      "resource": "Connection",
+      "key": "8c6e332c-054b-4d91-acdf-550e7c2d278e",
+      "id": "Connection8c6e332c-054b-4d91-acdf-550e7c2d278e8c6e332c-054b-4d91-acdf-550e7c2d278eFalse",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "8c6e332c-054b-4d91-acdf-550e7c2d278e",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "Connector": "uipath-google-gmail",
+        "UseConnectionService": "True"
+      }
+    },
+    {
+      "activityDisplayName": "Create Folder",
+      "activityId": "CreateFolderConnections_1",
+      "resource": "Connection",
+      "key": "07d2357f-01e7-423f-b76d-b0c7b72314dd",
+      "id": "Connection07d2357f-01e7-423f-b76d-b0c7b72314dd07d2357f-01e7-423f-b76d-b0c7b72314ddFalse",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "07d2357f-01e7-423f-b76d-b0c7b72314dd",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "Connector": "uipath-google-drive",
+        "UseConnectionService": "True"
+      }
+    },
+    {
+      "activityDisplayName": "Compress a PDF",
+      "activityId": "ConnectorActivity_18",
+      "resource": "Connection",
+      "key": "3cd3caad-beaa-42af-91f9-0dcdf5c8a628",
+      "id": "Connection3cd3caad-beaa-42af-91f9-0dcdf5c8a6283cd3caad-beaa-42af-91f9-0dcdf5c8a628False",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "3cd3caad-beaa-42af-91f9-0dcdf5c8a628",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "UseConnectionService": "true",
+        "BindingsVersion": "2.2",
+        "Connector": "uipath-adobe-pdfservices",
+        "ActivityName": "Compress a PDF"
+      }
+    },
+    {
+      "activityDisplayName": "Get Asset",
+      "activityId": "GetRobotAsset_1",
+      "resource": "asset",
+      "key": "GoogleOCRAPIKey",
+      "id": "assetGoogleOCRAPIKeyGoogleOCRAPIKeyFalse",
+      "value": {
+        "name": {
+          "defaultValue": "GoogleOCRAPIKey",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "Get Credential",
+      "activityId": "GetRobotCredential_2",
+      "resource": "asset",
+      "key": "UnAttended.Password",
+      "id": "assetUnAttended.PasswordUnAttendedFalsePasswordFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "UnAttended",
+          "isExpression": false
+        },
+        "name": {
+          "defaultValue": "Password",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "InitAllSettings",
+      "activityId": "FirstRunLibrary_7",
+      "resource": "Connection",
+      "key": "07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings",
+      "id": "Connection07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings07d2357f-01e7-423f-b76d-b0c7b72314ddFalse",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "07d2357f-01e7-423f-b76d-b0c7b72314dd",
+          "isExpression": false,
+          "displayName": "Get_File_or_Folder_Config_DataEntry"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "UseConnectionService": "True",
+        "Connector": "uipath-google-drive",
+        "CompilerActivityId": "GetFileFolderConnections_3",
+        "CompilerActivityDisplayName": "Get File or Folder-Config & DataEntry"
+      }
+    },
+    {
+      "activityDisplayName": "InitAllSettings",
+      "activityId": "FirstRunLibrary_7",
+      "resource": "Property",
+      "key": "07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings.InitAllSettings.P0",
+      "id": "Property07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings.InitAllSettings.P0My DriveFalse0AA8YnuvP5EcLUk9PVAFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "My Drive",
+          "isExpression": false,
+          "displayName": "File or folder"
+        },
+        "ID": {
+          "defaultValue": "0AA8YnuvP5EcLUk9PVA",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "InitAllSettings",
+        "ObjectName": "CuratedFileAndFolder",
+        "DisplayLabel": "FullName",
+        "CompilerActivityId": "GetFileFolderConnections_3",
+        "CompilerActivityDisplayName": "Get File or Folder-Config & DataEntry",
+        "ParentResourceKey": "Connection.07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings"
+      }
+    },
+    {
+      "activityDisplayName": "InitAllSettings",
+      "activityId": "FirstRunLibrary_7",
+      "resource": "Property",
+      "key": "07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings.InitAllSettings.P1",
+      "id": "Property07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings.InitAllSettings.P1My DriveFalse0AA8YnuvP5EcLUk9PVAFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "My Drive",
+          "isExpression": false,
+          "displayName": "Folder Name"
+        },
+        "ID": {
+          "defaultValue": "0AA8YnuvP5EcLUk9PVA",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "InitAllSettings",
+        "ObjectName": "CuratedFolder",
+        "DisplayLabel": "FullName",
+        "CompilerActivityId": "CreateFolderConnections_1",
+        "CompilerActivityDisplayName": "Create Folder-IGR",
+        "ParentResourceKey": "Connection.07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings"
+      }
+    },
+    {
+      "activityDisplayName": "InitAllSettings",
+      "activityId": "FirstRunLibrary_7",
+      "resource": "Property",
+      "key": "07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings.InitAllSettings.P2",
+      "id": "Property07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings.InitAllSettings.P2My DriveFalse0AA8YnuvP5EcLUk9PVAFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "My Drive",
+          "isExpression": false,
+          "displayName": "File or folder"
+        },
+        "ID": {
+          "defaultValue": "0AA8YnuvP5EcLUk9PVA",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "InitAllSettings",
+        "ObjectName": "CuratedFileAndFolder",
+        "DisplayLabel": "FullName",
+        "CompilerActivityId": "GetFileFolderConnections_4",
+        "CompilerActivityDisplayName": "Get File or Folder-Config & DataEntry",
+        "ParentResourceKey": "Connection.07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings"
+      }
+    }
+  ]
+}

@@ -5,6 +5,7 @@
   "main": "Main.xaml",
   "dependencies": {
     "FirstRunLibrary": "[1.0.19]",
+    "Microsoft.Office.Interop.Word": "[15.0.4797.1004]",
     "UiPath.Excel.Activities": "[3.6.1]",
     "UiPath.GSuite.Activities": "[3.12.10]",
     "UiPath.IntegrationService.Activities": "[1.36.0]",
@@ -14,7 +15,8 @@
     "UiPath.PDF.Activities": "[4.3.0]",
     "UiPath.System.Activities": "[26.8.2]",
     "UiPath.UIAutomation.Activities": "[26.10.5]",
-    "UiPath.WebAPI.Activities": "[2.5.2]"
+    "UiPath.WebAPI.Activities": "[2.5.2]",
+    "UiPath.Word.Activities": "[2.8.0]"
   },
   "webServices": [],
   "entitiesStores": [],

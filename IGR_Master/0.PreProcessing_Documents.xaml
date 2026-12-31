@@ -233,7 +233,6 @@
       <AssemblyReference>UiPath.GSuite</AssemblyReference>
       <AssemblyReference>UiPath.OmniPage.Activities</AssemblyReference>
       <AssemblyReference>System.Linq.AsyncEnumerable</AssemblyReference>
-      <AssemblyReference>IGR_Master.Core</AssemblyReference>
       <AssemblyReference>UiPath.GoogleCloud</AssemblyReference>
       <AssemblyReference>CA7E05AC10A_v1_sub_o.WsY942ih63C1SO1t6b4sXc2</AssemblyReference>
       <AssemblyReference>ImageActivities</AssemblyReference>
@@ -244,6 +243,7 @@
       <AssemblyReference>System.Net.WebHeaderCollection</AssemblyReference>
       <AssemblyReference>System.Net.WebClient</AssemblyReference>
       <AssemblyReference>System.Net.Requests</AssemblyReference>
+      <AssemblyReference>IGR_Master.Core</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
   <sap:WorkflowViewStateService.ViewState>
@@ -251,7 +251,7 @@
       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
     </scg:Dictionary>
   </sap:WorkflowViewStateService.ViewState>
-  <Sequence DisplayName="PreProcessing_Documents" sap:VirtualizedContainerService.HintSize="857,9051" sap2010:WorkflowViewState.IdRef="Sequence_169">
+  <Sequence DisplayName="PreProcessing_Documents" sap:VirtualizedContainerService.HintSize="858.6666666666666,5842" sap2010:WorkflowViewState.IdRef="Sequence_169">
     <Sequence.Variables>
       <Variable x:TypeArguments="s:String[]" Name="tenantNames" />
       <Variable x:TypeArguments="s:String[]" Name="ownerNames" />
@@ -262,7 +262,7 @@
       <Variable x:TypeArguments="x:String" Name="InputFolder" />
       <Variable x:TypeArguments="s:String[]" Name="files" />
       <Variable x:TypeArguments="x:String" Name="MasterFile" />
-      <Variable x:TypeArguments="x:String" Name="masterText" />
+      <Variable x:TypeArguments="x:String" Default="RegistrationType:New Owner1: Bhausaheb Sahebrao Ghorpade bsghorpade11@gmail.com 9650633811\n\nOwner2: Nanda Bhausaheb Ghorpade nandini1357@gmail.com 9075082327\n\nTenant: Suyog Vinaykumar Kapileshwar\n\nFamily: Vinaykumar Vaman Kapileshwar - Father 2-08" Name="masterText" />
       <Variable x:TypeArguments="p1:Document" Name="masterDOM" />
       <Variable x:TypeArguments="njl:JObject" Name="jsonResult" />
       <Variable x:TypeArguments="x:String" Name="personName" />
@@ -336,7 +336,7 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="826,9028" sap2010:WorkflowViewState.IdRef="TryCatch_11">
+    <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="826,5819.333333333333" sap2010:WorkflowViewState.IdRef="TryCatch_11">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -344,7 +344,7 @@
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
       <TryCatch.Try>
-        <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="824,4261" sap2010:WorkflowViewState.IdRef="Sequence_395">
+        <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="824,5066" sap2010:WorkflowViewState.IdRef="Sequence_395">
           <Sequence.Variables>
             <Variable x:TypeArguments="scg:List(sd:DataRow)" Name="rowsToRemove" />
           </Sequence.Variables>
@@ -354,7 +354,7 @@
               <x:Boolean x:Key="IsPinned">False</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <Sequence DisplayName="Whole Process" sap:VirtualizedContainerService.HintSize="790,4201" sap2010:WorkflowViewState.IdRef="Sequence_397">
+          <Sequence DisplayName="Whole Process" sap:VirtualizedContainerService.HintSize="790,5006" sap2010:WorkflowViewState.IdRef="Sequence_397">
             <Sequence.Variables>
               <Variable x:TypeArguments="sd:DataTable" Name="dtDuplicates" />
               <Variable x:TypeArguments="x:Int32" Name="digiIndex" />
@@ -367,7 +367,7 @@
                 <x:Boolean x:Key="IsPinned">False</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="756,304" sap2010:WorkflowViewState.IdRef="MultipleAssign_62">
+            <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="756,302.6666666666667" sap2010:WorkflowViewState.IdRef="MultipleAssign_62">
               <ui:MultipleAssign.AssignOperations>
                 <scg:List x:TypeArguments="ui:AssignOperation" Capacity="8">
                   <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_149">
@@ -427,7 +427,7 @@
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
             </ui:MultipleAssign>
-            <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="0.DocsLabeling - Invoke Workflow File (0.DocsLabeling.xaml)" sap:VirtualizedContainerService.HintSize="756,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_7" UnSafe="False" WorkflowFileName="0.DocsLabeling.xaml">
+            <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="0.DocsLabeling - Invoke Workflow File (0.DocsLabeling.xaml)" sap:VirtualizedContainerService.HintSize="756,177.33333333333334" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_7" UnSafe="False" WorkflowFileName="0.DocsLabeling.xaml">
               <ui:InvokeWorkflowFile.Arguments>
                 <OutArgument x:TypeArguments="njl:JArray" x:Key="TenantDetails">[TenantDetails]</OutArgument>
                 <OutArgument x:TypeArguments="x:String" x:Key="DocumentID">[DocumentID]</OutArgument>
@@ -445,7 +445,7 @@
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
             </ui:InvokeWorkflowFile>
-            <If Condition="[dtDocuments Is Nothing OrElse dtDocuments.Rows.Count = 0]" DisplayName="If-dtDocumets Empty?" sap:VirtualizedContainerService.HintSize="756,3636.6666666666665" sap2010:WorkflowViewState.IdRef="If_161">
+            <If Condition="[dtDocuments Is Nothing OrElse dtDocuments.Rows.Count = 0]" DisplayName="If-dtDocumets Empty?" sap:VirtualizedContainerService.HintSize="756,4443.333333333333" sap2010:WorkflowViewState.IdRef="If_161">
               <If.Then>
                 <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="754,174.66666666666666" sap2010:WorkflowViewState.IdRef="Sequence_610">
                   <sap:WorkflowViewStateService.ViewState>
@@ -457,14 +457,14 @@
                 </Sequence>
               </If.Then>
               <If.Else>
-                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="754,3298.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_611">
+                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="754,4105.333333333333" sap2010:WorkflowViewState.IdRef="Sequence_611">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                       <x:Boolean x:Key="IsPinned">False</x:Boolean>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
-                  <Sequence DisplayName="dtDocuments having Data" sap:VirtualizedContainerService.HintSize="720,3238.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_609">
+                  <Sequence DisplayName="dtDocuments having Data" sap:VirtualizedContainerService.HintSize="720,4045.3333333333335" sap2010:WorkflowViewState.IdRef="Sequence_609">
                     <sap:WorkflowViewStateService.ViewState>
                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -962,13 +962,13 @@ System.Net.WebUtility.HtmlEncode(in_Config("Mobile").ToString.Trim) &amp;
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
                     </ui:InvokeWorkflowFile>
-                    <Sequence DisplayName="Send DigiText to ProcrssPDF" sap:VirtualizedContainerService.HintSize="686,57.333333333333336" sap2010:WorkflowViewState.IdRef="Sequence_591">
+                    <Sequence DisplayName="Send DigiText to ProcrssPDF" sap:VirtualizedContainerService.HintSize="686,494.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_591">
                       <Sequence.Variables>
                         <Variable x:TypeArguments="sd:DataTable" Name="dtTemp" />
                       </Sequence.Variables>
                       <sap:WorkflowViewStateService.ViewState>
                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                           <x:Boolean x:Key="IsPinned">False</x:Boolean>
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
@@ -978,13 +978,13 @@ System.Net.WebUtility.HtmlEncode(in_Config("Mobile").ToString.Trim) &amp;
                             <ActivityAction.Argument>
                               <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
                             </ActivityAction.Argument>
-                            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="450,228" sap2010:WorkflowViewState.IdRef="Sequence_592">
+                            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="468.6666666666667,228" sap2010:WorkflowViewState.IdRef="Sequence_592">
                               <sap:WorkflowViewStateService.ViewState>
                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                 </scg:Dictionary>
                               </sap:WorkflowViewStateService.ViewState>
-                              <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="Process_PDF - Copy (1) - Invoke Workflow File (Process_PDF - Copy (1).xaml)" sap:VirtualizedContainerService.HintSize="416,168" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_9" UnSafe="False" WorkflowFileName="Process_PDF - Copy (1).xaml">
+                              <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="Process_PDF - Copy (1) - Invoke Workflow File (Process_PDF - Copy (1).xaml)" sap:VirtualizedContainerService.HintSize="434.6666666666667,168" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_9" UnSafe="False" WorkflowFileName="Process_PDF - Copy (1).xaml">
                                 <ui:InvokeWorkflowFile.Arguments>
                                   <InArgument x:TypeArguments="x:Int32" x:Key="PersonIndex">[Cint(CurrentRow("PersonIndex").ToString)]</InArgument>
                                   <InArgument x:TypeArguments="x:String" x:Key="digiText">[CurrentRow("DigiText").ToString]</InArgument>
@@ -995,6 +995,7 @@ System.Net.WebUtility.HtmlEncode(in_Config("Mobile").ToString.Trim) &amp;
                                   <InArgument x:TypeArguments="x:String" x:Key="in_DocumentID">[DocumentID]</InArgument>
                                   <InArgument x:TypeArguments="x:String" x:Key="PersonType">[CurrentRow("PersonType").ToString]</InArgument>
                                   <InArgument x:TypeArguments="scg:Dictionary(x:String, x:Object)" x:Key="in_Config">[in_Config]</InArgument>
+                                  <InArgument x:TypeArguments="x:String" x:Key="NewTenant">[If(tenantNames IsNot Nothing AndAlso tenantNames.Length &gt; 0 AndAlso Not String.IsNullOrWhiteSpace(tenantNames(0)), tenantNames(0), "")]</InArgument>
                                 </ui:InvokeWorkflowFile.Arguments>
                                 <sap:WorkflowViewStateService.ViewState>
                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -1080,10 +1081,10 @@ Trim().ToUpper() = "INDEXII"), dtDocuments.AsEnumerable().Where(Function(r) r("d
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
                     </ui:MultipleAssign>
-                    <Sequence DisplayName="Merge PDFs" sap:VirtualizedContainerService.HintSize="686,57.333333333333336" sap2010:WorkflowViewState.IdRef="Sequence_320">
+                    <Sequence DisplayName="Merge PDFs" sap:VirtualizedContainerService.HintSize="686,426.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_320">
                       <sap:WorkflowViewStateService.ViewState>
                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                           <x:Boolean x:Key="IsPinned">False</x:Boolean>
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
@@ -3623,7 +3624,7 @@ CopyToDataTable()]</InArgument>
             <ActivityAction.Argument>
               <DelegateInArgument x:TypeArguments="si:FileNotFoundException" Name="exception" />
             </ActivityAction.Argument>
-            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="824,284.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_329">
+            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="824,165.33333333333334" sap2010:WorkflowViewState.IdRef="Sequence_329">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -3644,7 +3645,14 @@ CopyToDataTable()]</InArgument>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
               </Assign>
-              <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="790,167.33333333333334" sap2010:WorkflowViewState.IdRef="LogMessage_134" Message="[exception.Message]" />
+              <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="790,48" sap2010:WorkflowViewState.IdRef="LogMessage_134" Message="[exception.Message]">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </ui:LogMessage>
             </Sequence>
           </ActivityAction>
         </Catch>
@@ -3680,7 +3688,7 @@ CopyToDataTable()]</InArgument>
         </Catch>
       </TryCatch.Catches>
       <TryCatch.Finally>
-        <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="790,4058.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_331">
+        <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="824,165.33333333333334" sap2010:WorkflowViewState.IdRef="Sequence_331">
           <Sequence.Variables>
             <Variable x:TypeArguments="scg:IEnumerable(x:String)" Name="pdfFiles" />
             <Variable x:TypeArguments="upr:ILocalResource" Name="fileResource" />
@@ -3692,22 +3700,22 @@ CopyToDataTable()]</InArgument>
               <x:Boolean x:Key="IsPinned">False</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <If Condition="[isOk]" sap:VirtualizedContainerService.HintSize="756,3950.6666666666665" sap2010:WorkflowViewState.IdRef="If_106">
+          <If Condition="[isOk]" sap:VirtualizedContainerService.HintSize="790,57.333333333333336" sap2010:WorkflowViewState.IdRef="If_106">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
                 <x:Boolean x:Key="IsPinned">False</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
             <If.Then>
-              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="754,3687.3333333333335" sap2010:WorkflowViewState.IdRef="Sequence_433">
+              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="684,1331.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_433">
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                     <x:Boolean x:Key="IsPinned">False</x:Boolean>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
-                <ui:InvokeCode ContinueOnError="{x:Null}" Code="Dim tempFolder As String = System.IO.Path.Combine(outputFolder, &quot;temp&quot;)&#xA;&#xA;If System.IO.Directory.Exists(tempFolder) Then&#xA;    System.IO.Directory.Delete(tempFolder, True)&#xA;End If&#xA;&#xA;System.IO.Directory.CreateDirectory(tempFolder)" DisplayName="Invoke Code" sap:VirtualizedContainerService.HintSize="720,57.333333333333336" sap2010:WorkflowViewState.IdRef="InvokeCode_14">
+                <ui:InvokeCode ContinueOnError="{x:Null}" Code="Dim tempFolder As String = System.IO.Path.Combine(outputFolder, &quot;temp&quot;)&#xA;&#xA;If System.IO.Directory.Exists(tempFolder) Then&#xA;    System.IO.Directory.Delete(tempFolder, True)&#xA;End If&#xA;&#xA;System.IO.Directory.CreateDirectory(tempFolder)" DisplayName="Invoke Code" sap:VirtualizedContainerService.HintSize="650,57.333333333333336" sap2010:WorkflowViewState.IdRef="InvokeCode_14">
                   <ui:InvokeCode.Arguments>
                     <InArgument x:TypeArguments="x:String" x:Key="OutputFolder">[OutputFolder]</InArgument>
                   </ui:InvokeCode.Arguments>
@@ -3718,7 +3726,7 @@ CopyToDataTable()]</InArgument>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </ui:InvokeCode>
-                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="720,57.333333333333336" sap2010:WorkflowViewState.IdRef="LogMessage_143" Message="[&quot;Temp Files Deleted&quot;]">
+                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="650,57.333333333333336" sap2010:WorkflowViewState.IdRef="LogMessage_143" Message="[&quot;Temp Files Deleted&quot;]">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -3726,7 +3734,7 @@ CopyToDataTable()]</InArgument>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </ui:LogMessage>
-                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="720,57.333333333333336" sap2010:WorkflowViewState.IdRef="LogMessage_161" Message="[&quot;Copy pdf files on drive&quot;]">
+                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="650,57.333333333333336" sap2010:WorkflowViewState.IdRef="LogMessage_161" Message="[&quot;Copy pdf files on drive&quot;]">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -3734,7 +3742,7 @@ CopyToDataTable()]</InArgument>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </ui:LogMessage>
-                <Assign sap:VirtualizedContainerService.HintSize="720,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_193">
+                <Assign sap:VirtualizedContainerService.HintSize="650,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_193">
                   <Assign.To>
                     <OutArgument x:TypeArguments="scg:IEnumerable(x:String)">[pdfFiles]</OutArgument>
                   </Assign.To>
@@ -3748,7 +3756,7 @@ CopyToDataTable()]</InArgument>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </Assign>
-                <uga:CreateFolderConnections BrowserParentFolderFriendlyName="{x:Null}" BrowserParentFolderId="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" FolderIdBackup="{x:Reference __ReferenceID0}" FolderPath="{x:Null}" NewFolderDescription="{x:Null}" ParentFolderExisting="{x:Null}" AuthScopesInvalid="False" ConflictResolution="Rename" ConnectionId="07d2357f-01e7-423f-b76d-b0c7b72314dd" DisplayName="Create Folder" FolderInputMode="FolderName" sap:VirtualizedContainerService.HintSize="720,292" sap2010:WorkflowViewState.IdRef="CreateFolderConnections_1" ManualEntryParentFolderId="[in_Config(&quot;GDTemporaryFolder&quot;).ToString]" NewFolderName="[If(ownerNames IsNot Nothing AndAlso ownerNames.Length &gt; 0, ownerNames(0).ToString, &quot;&quot;) + &quot; - &quot; + If(tenantNames IsNot Nothing AndAlso tenantNames.Length &gt; 0, tenantNames(0).ToString, &quot;&quot;)]" ParentFolderInputMode="UrlOrId" Result="[OwnerTenantDocsFolder]" UseConnectionService="True">
+                <uga:CreateFolderConnections BrowserParentFolderFriendlyName="{x:Null}" BrowserParentFolderId="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" FolderIdBackup="{x:Reference __ReferenceID0}" FolderPath="{x:Null}" NewFolderDescription="{x:Null}" ParentFolderExisting="{x:Null}" AuthScopesInvalid="False" ConflictResolution="Rename" ConnectionId="07d2357f-01e7-423f-b76d-b0c7b72314dd" DisplayName="Create Folder" FolderInputMode="FolderName" sap:VirtualizedContainerService.HintSize="650,292" sap2010:WorkflowViewState.IdRef="CreateFolderConnections_1" ManualEntryParentFolderId="[in_Config(&quot;GDTemporaryFolder&quot;).ToString]" NewFolderName="[If(ownerNames IsNot Nothing AndAlso ownerNames.Length &gt; 0, ownerNames(0).ToString, &quot;&quot;) + &quot; - &quot; + If(tenantNames IsNot Nothing AndAlso tenantNames.Length &gt; 0, tenantNames(0).ToString, &quot;&quot;)]" ParentFolderInputMode="UrlOrId" Result="[OwnerTenantDocsFolder]" UseConnectionService="True">
                   <uga:CreateFolderConnections.FolderInputModeBackup>
                     <usau:BackupSlot x:TypeArguments="ugade:ECreateFolderMode" StoredValue="FolderName">
                       <usau:BackupSlot.BackupValues>
@@ -3783,7 +3791,7 @@ CopyToDataTable()]</InArgument>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </uga:CreateFolderConnections>
-                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="720,176.66666666666666" sap2010:WorkflowViewState.IdRef="LogMessage_166" Message="[&quot;New Folder Created: &quot; + If(ownerNames IsNot Nothing AndAlso ownerNames.Length &gt; 0, ownerNames(0).ToString, &quot;&quot;) + &quot; - &quot; + If(tenantNames IsNot Nothing AndAlso tenantNames.Length &gt; 0, tenantNames(0).ToString, &quot;&quot;)]">
+                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="650,176.66666666666666" sap2010:WorkflowViewState.IdRef="LogMessage_166" Message="[&quot;New Folder Created: &quot; + If(ownerNames IsNot Nothing AndAlso ownerNames.Length &gt; 0, ownerNames(0).ToString, &quot;&quot;) + &quot; - &quot; + If(tenantNames IsNot Nothing AndAlso tenantNames.Length &gt; 0, tenantNames(0).ToString, &quot;&quot;)]">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -3791,7 +3799,7 @@ CopyToDataTable()]</InArgument>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </ui:LogMessage>
-                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="720,176.66666666666666" sap2010:WorkflowViewState.IdRef="LogMessage_163" Message="[OwnerTenantDocsFolder]">
+                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="650,176.66666666666666" sap2010:WorkflowViewState.IdRef="LogMessage_163" Message="[OwnerTenantDocsFolder]">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -3799,7 +3807,7 @@ CopyToDataTable()]</InArgument>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </ui:LogMessage>
-                <ui:ForEachFileX DisplayName="For Each File in Folder-Upload Drive files" Folder="[OutputFolder]" sap:VirtualizedContainerService.HintSize="720,57.333333333333336" sap2010:WorkflowViewState.IdRef="ForEachFileX_4" IncludeSubDirectories="False" OrderBy="NameAscFirst" SkipFolderWithoutPermission="False">
+                <ui:ForEachFileX DisplayName="For Each File in Folder-Upload Drive files" Folder="[OutputFolder]" sap:VirtualizedContainerService.HintSize="650,57.333333333333336" sap2010:WorkflowViewState.IdRef="ForEachFileX_4" IncludeSubDirectories="False" OrderBy="NameAscFirst" SkipFolderWithoutPermission="False">
                   <ui:ForEachFileX.Body>
                     <ActivityAction x:TypeArguments="si:FileInfo, x:Int32">
                       <ActivityAction.Argument1>
@@ -3980,7 +3988,7 @@ CopyToDataTable()]</InArgument>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </ui:ForEachFileX>
-                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="720,57.333333333333336" sap2010:WorkflowViewState.IdRef="LogMessage_162" Message="[&quot;Copied pdf files on drive&quot;]">
+                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="650,57.333333333333336" sap2010:WorkflowViewState.IdRef="LogMessage_162" Message="[&quot;Copied pdf files on drive&quot;]">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -3988,7 +3996,7 @@ CopyToDataTable()]</InArgument>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </ui:LogMessage>
-                <ui:ForEachFileX DisplayName="For Each File in Folder-Remove Input Files" Folder="[InputFolder]" sap:VirtualizedContainerService.HintSize="720,57.333333333333336" sap2010:WorkflowViewState.IdRef="ForEachFileX_5" IncludeSubDirectories="False" OrderBy="NameAscFirst" SkipFolderWithoutPermission="False">
+                <ui:ForEachFileX DisplayName="For Each File in Folder-Remove Input Files" Folder="[InputFolder]" sap:VirtualizedContainerService.HintSize="650,57.333333333333336" sap2010:WorkflowViewState.IdRef="ForEachFileX_5" IncludeSubDirectories="False" OrderBy="NameAscFirst" SkipFolderWithoutPermission="False">
                   <ui:ForEachFileX.Body>
                     <ActivityAction x:TypeArguments="si:FileInfo, x:Int32">
                       <ActivityAction.Argument1>
@@ -4037,7 +4045,7 @@ CopyToDataTable()]</InArgument>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </ui:ForEachFileX>
-                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="720,57.333333333333336" sap2010:WorkflowViewState.IdRef="LogMessage_177" Message="[&quot;Input Files Deleted&quot;]">
+                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="650,57.333333333333336" sap2010:WorkflowViewState.IdRef="LogMessage_177" Message="[&quot;Input Files Deleted&quot;]">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -4045,24 +4053,24 @@ CopyToDataTable()]</InArgument>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </ui:LogMessage>
-                <Sequence DisplayName="Update Token with CurrentStep: Documents" sap:VirtualizedContainerService.HintSize="720,2404" sap2010:WorkflowViewState.IdRef="Sequence_581">
+                <Sequence DisplayName="Update Token with CurrentStep: Documents" sap:VirtualizedContainerService.HintSize="650,48" sap2010:WorkflowViewState.IdRef="Sequence_581">
                   <Sequence.Variables>
                     <Variable x:TypeArguments="sd:DataTable" Name="dtTable" />
                   </Sequence.Variables>
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
                       <x:Boolean x:Key="IsPinned">False</x:Boolean>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
-                  <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="Read Range Workbook - Invoke Workflow File (Read Range Workbook.xaml)" sap:VirtualizedContainerService.HintSize="686,177.33333333333334" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_10" UnSafe="False" WorkflowFileName="Read Range Workbook.xaml">
+                  <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="Read Range Workbook - Invoke Workflow File (Read Range Workbook.xaml)" sap:VirtualizedContainerService.HintSize="616,177.33333333333334" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_10" UnSafe="False" WorkflowFileName="Read Range Workbook.xaml">
                     <ui:InvokeWorkflowFile.Arguments>
                       <InOutArgument x:TypeArguments="sd:DataTable" x:Key="dtTable">[dtTable]</InOutArgument>
                       <InArgument x:TypeArguments="x:String" x:Key="SheetName">[in_Config("TokenDetailsSheet").ToString]</InArgument>
                       <InArgument x:TypeArguments="x:String" x:Key="DataEntryFile">[DataEntryFile]</InArgument>
                     </ui:InvokeWorkflowFile.Arguments>
                   </ui:InvokeWorkflowFile>
-                  <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="686,57.333333333333336" sap2010:WorkflowViewState.IdRef="CommentOut_107">
+                  <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="616,57.333333333333336" sap2010:WorkflowViewState.IdRef="CommentOut_107">
                     <ui:CommentOut.Body>
                       <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="650,280" sap2010:WorkflowViewState.IdRef="Sequence_593">
                         <sap:WorkflowViewStateService.ViewState>
@@ -4087,7 +4095,7 @@ CopyToDataTable()]</InArgument>
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
                   </ui:CommentOut>
-                  <ui:FilterDataTable DataTable="[dtTable]" DisplayName="Filter Data Table" FilterRowsMode="Keep" sap:VirtualizedContainerService.HintSize="686,196" sap2010:WorkflowViewState.IdRef="FilterDataTable_1" OutputDataTable="[dtTable]" SelectColumnsMode="Remove">
+                  <ui:FilterDataTable DataTable="[dtTable]" DisplayName="Filter Data Table" FilterRowsMode="Keep" sap:VirtualizedContainerService.HintSize="616,196" sap2010:WorkflowViewState.IdRef="FilterDataTable_1" OutputDataTable="[dtTable]" SelectColumnsMode="Remove">
                     <ui:FilterDataTable.Filters>
                       <scg:List x:TypeArguments="ui:FilterOperationArgument" Capacity="4">
                         <ui:FilterOperationArgument BooleanOperator="And" Operator="EQ">
@@ -4120,28 +4128,28 @@ CopyToDataTable()]</InArgument>
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
                   </ui:FilterDataTable>
-                  <If Condition="[dtTable.RowCount&lt;&gt;0]" DisplayName="If-Update TokenDetails with Status" sap:VirtualizedContainerService.HintSize="686,1890.6666666666667" sap2010:WorkflowViewState.IdRef="If_156">
+                  <If Condition="[dtTable.RowCount&lt;&gt;0]" DisplayName="If-Update TokenDetails with Status" sap:VirtualizedContainerService.HintSize="616,48" sap2010:WorkflowViewState.IdRef="If_156">
                     <sap:WorkflowViewStateService.ViewState>
                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
                         <x:Boolean x:Key="IsPinned">False</x:Boolean>
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
                     <If.Then>
-                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="684,1636.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_582">
+                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="684,108" sap2010:WorkflowViewState.IdRef="Sequence_582">
                         <sap:WorkflowViewStateService.ViewState>
                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
-                        <Sequence DisplayName="Update TokenSheet" sap:VirtualizedContainerService.HintSize="650,1576.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_584">
+                        <Sequence DisplayName="Update TokenSheet" sap:VirtualizedContainerService.HintSize="650,48" sap2010:WorkflowViewState.IdRef="Sequence_584">
                           <Sequence.Variables>
                             <Variable x:TypeArguments="sd:DataTable" Name="dtTemp" />
                             <Variable x:TypeArguments="x:Boolean" Name="isUpdated" />
                           </Sequence.Variables>
                           <sap:WorkflowViewStateService.ViewState>
                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
                               <x:Boolean x:Key="IsPinned">False</x:Boolean>
                             </scg:Dictionary>
                           </sap:WorkflowViewStateService.ViewState>
@@ -4177,7 +4185,7 @@ CopyToDataTable()]</InArgument>
                               </scg:Dictionary>
                             </sap:WorkflowViewStateService.ViewState>
                           </ui:CommentOut>
-                          <ui:InvokeCode ContinueOnError="{x:Null}" Code="isUpdated=False&#xA;Dim row As DataRow =&#xA;    dtTemp.AsEnumerable().&#xA;        Where(Function(r) r(&quot;DocumentID&quot;).ToString.Trim.Equals(DocumentID, StringComparison.OrdinalIgnoreCase)).&#xA;        FirstOrDefault()&#xA;&#x9;&#x9;&#xA;If row IsNot Nothing Then&#xA;&#x9;row(&quot;CurrentStep&quot;)=&quot;Property&quot;&#xA;&#x9;row(&quot;DocType&quot;)=RegistrationType&#xA;&#x9;row(&quot;Owner&quot;)=Owner&#xA;&#x9;row(&quot;Tenant&quot;)=Tenant&#xA;&#x9;row(&quot;pdfProcessed&quot;)=True&#xA;&#x9;row(&quot;LastUpdated&quot;)=now&#xA;&#x9;isUpdated=True&#xA;End If" DisplayName="Invoke Code" sap:VirtualizedContainerService.HintSize="616,406.6666666666667" sap2010:WorkflowViewState.IdRef="InvokeCode_27">
+                          <ui:InvokeCode ContinueOnError="{x:Null}" Code="isUpdated=False&#xA;Dim row As DataRow =&#xA;    dtTemp.AsEnumerable().&#xA;        Where(Function(r) r(&quot;DocumentID&quot;).ToString.Trim.Equals(DocumentID, StringComparison.OrdinalIgnoreCase)).&#xA;        FirstOrDefault()&#xA;&#x9;&#x9;&#xA;If row IsNot Nothing Then&#xA;&#x9;row(&quot;CurrentStep&quot;)=&quot;Property&quot;&#xA;&#x9;row(&quot;DocType&quot;)=RegistrationType&#xA;&#x9;row(&quot;Owner&quot;)=Owner&#xA;&#x9;row(&quot;Tenant&quot;)=Tenant&#xA;&#x9;row(&quot;pdfProcessed&quot;)=True&#xA;&#x9;row(&quot;LastUpdated&quot;)=now&#xA;&#x9;isUpdated=True&#xA;End If" DisplayName="Invoke Code" sap:VirtualizedContainerService.HintSize="616,57.333333333333336" sap2010:WorkflowViewState.IdRef="InvokeCode_27">
                             <ui:InvokeCode.Arguments>
                               <InOutArgument x:TypeArguments="sd:DataTable" x:Key="dtTemp">[dtTemp]</InOutArgument>
                               <OutArgument x:TypeArguments="x:Boolean" x:Key="isUpdated">[isUpdated]</OutArgument>
@@ -4188,7 +4196,7 @@ CopyToDataTable()]</InArgument>
                             </ui:InvokeCode.Arguments>
                             <sap:WorkflowViewStateService.ViewState>
                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
                                 <x:Boolean x:Key="IsPinned">False</x:Boolean>
                               </scg:Dictionary>
                             </sap:WorkflowViewStateService.ViewState>
@@ -4270,7 +4278,7 @@ CopyToDataTable()]</InArgument>
               </Sequence>
             </If.Then>
             <If.Else>
-              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="754,90.66666666666667" sap2010:WorkflowViewState.IdRef="Sequence_434">
+              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="684,90.66666666666667" sap2010:WorkflowViewState.IdRef="Sequence_434">
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -4279,7 +4287,7 @@ CopyToDataTable()]</InArgument>
               </Sequence>
             </If.Else>
           </If>
-          <Sequence DisplayName="Google Drive upload" sap:VirtualizedContainerService.HintSize="756,48" sap2010:WorkflowViewState.IdRef="Sequence_545">
+          <Sequence DisplayName="Google Drive upload" sap:VirtualizedContainerService.HintSize="790,48" sap2010:WorkflowViewState.IdRef="Sequence_545">
             <Sequence.Variables>
               <Variable x:TypeArguments="upr:ILocalResource" Name="fileResource" />
             </Sequence.Variables>

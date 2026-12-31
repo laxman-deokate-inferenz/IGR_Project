@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="gC16yHPYEUut-qCaqo5z6w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="web.whatsapp.com" CVScreenId="a6385935-4ebc-452f-b57c-1604a6b7ce02" DesignTimeRectangle="514, 642, 828, 22" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='P' /&gt;" Guid="4bac9d7d-d0fb-49a9-82fd-3bdf7bfb5eaa" ScopeSelectorArgument="&lt;html app='chrome.exe' title='(19) WhatsApp Business' /&gt;" SearchSteps="Selector" Version="V8" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="87773020af0f88cd9cbe3a11302bafaf.jpg" xmlns="">0woGg-GPbuU6P2DtKPRSXJA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

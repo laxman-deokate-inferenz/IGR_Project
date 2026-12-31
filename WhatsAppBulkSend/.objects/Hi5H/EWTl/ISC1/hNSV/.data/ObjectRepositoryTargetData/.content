@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="NHfU3CaohkyxGmGA-_0RkA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="web.whatsapp.com" CVScreenId="72a7cdc6-ab0b-4b4b-9825-3b6bc3ae510b" DesignTimeRectangle="482, 666, 892, 62" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;footer&amp;gt;div' isleaf='1' parentid='main' tag='DIV' /&gt;" Guid="41601eb3-0a6f-4653-907a-cb2ad1fa1bad" ScopeSelectorArgument="&lt;html app='chrome.exe' title='(21) WhatsApp Business' /&gt;" SearchSteps="Selector" Version="V8" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="91a6d42f6bb893a90359d9635940e6d9.jpg" xmlns="">069EIBhZczUOJJkf8LCG1bQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

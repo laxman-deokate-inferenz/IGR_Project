@@ -1,0 +1,14 @@
+﻿{
+  "Name": "You can't send messages…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "hNSVAmL160Kw1RnEa-JkQA",
+  "Reference": "q-cv-y4mSESjSFDGWyXq3w/hNSVAmL160Kw1RnEa-JkQA",
+  "ParentRef": "q-cv-y4mSESjSFDGWyXq3w/ISC1uPJfcUGRpGNJKzEkFg",
+  "Created": "2026-12-28T18:37:10.423684Z",
+  "Updated": "2026-12-28T18:37:10.423684Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "InitAllSettings",
+      "activityId": "FirstRunLibrary_4",
+      "resource": "Connection",
+      "key": "07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings",
+      "id": "Connection07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings07d2357f-01e7-423f-b76d-b0c7b72314ddFalse",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "07d2357f-01e7-423f-b76d-b0c7b72314dd",
+          "isExpression": false,
+          "displayName": "Get_File_or_Folder_Config_DataEntry"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "UseConnectionService": "True",
+        "Connector": "uipath-google-drive",
+        "CompilerActivityId": "GetFileFolderConnections_3",
+        "CompilerActivityDisplayName": "Get File or Folder-Config & DataEntry"
+      }
+    },
+    {
+      "activityDisplayName": "InitAllSettings",
+      "activityId": "FirstRunLibrary_4",
+      "resource": "Property",
+      "key": "07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings.InitAllSettings.P0",
+      "id": "Property07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings.InitAllSettings.P0My DriveFalse0AA8YnuvP5EcLUk9PVAFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "My Drive",
+          "isExpression": false,
+          "displayName": "File or folder"
+        },
+        "ID": {
+          "defaultValue": "0AA8YnuvP5EcLUk9PVA",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "InitAllSettings",
+        "ObjectName": "CuratedFileAndFolder",
+        "DisplayLabel": "FullName",
+        "CompilerActivityId": "GetFileFolderConnections_3",
+        "CompilerActivityDisplayName": "Get File or Folder-Config & DataEntry",
+        "ParentResourceKey": "Connection.07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings"
+      }
+    },
+    {
+      "activityDisplayName": "InitAllSettings",
+      "activityId": "FirstRunLibrary_4",
+      "resource": "Property",
+      "key": "07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings.InitAllSettings.P1",
+      "id": "Property07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings.InitAllSettings.P1My DriveFalse0AA8YnuvP5EcLUk9PVAFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "My Drive",
+          "isExpression": false,
+          "displayName": "Folder Name"
+        },
+        "ID": {
+          "defaultValue": "0AA8YnuvP5EcLUk9PVA",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "InitAllSettings",
+        "ObjectName": "CuratedFolder",
+        "DisplayLabel": "FullName",
+        "CompilerActivityId": "CreateFolderConnections_1",
+        "CompilerActivityDisplayName": "Create Folder-IGR",
+        "ParentResourceKey": "Connection.07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings"
+      }
+    },
+    {
+      "activityDisplayName": "InitAllSettings",
+      "activityId": "FirstRunLibrary_4",
+      "resource": "Property",
+      "key": "07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings.InitAllSettings.P2",
+      "id": "Property07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings.InitAllSettings.P2My DriveFalse0AA8YnuvP5EcLUk9PVAFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "My Drive",
+          "isExpression": false,
+          "displayName": "File or folder"
+        },
+        "ID": {
+          "defaultValue": "0AA8YnuvP5EcLUk9PVA",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "InitAllSettings",
+        "ObjectName": "CuratedFileAndFolder",
+        "DisplayLabel": "FullName",
+        "CompilerActivityId": "GetFileFolderConnections_4",
+        "CompilerActivityDisplayName": "Get File or Folder-Config & DataEntry",
+        "ParentResourceKey": "Connection.07d2357f-01e7-423f-b76d-b0c7b72314ddInitAllSettings"
+      }
+    },
+    {
+      "activityDisplayName": "Download File",
+      "activityId": "DownloadFileConnections_12",
+      "resource": "Connection",
+      "key": "07d2357f-01e7-423f-b76d-b0c7b72314dd",
+      "id": "Connection07d2357f-01e7-423f-b76d-b0c7b72314dd07d2357f-01e7-423f-b76d-b0c7b72314ddFalse",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "07d2357f-01e7-423f-b76d-b0c7b72314dd",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "Connector": "uipath-google-drive",
+        "UseConnectionService": "True"
+      }
+    }
+  ]
+}

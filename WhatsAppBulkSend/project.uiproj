@@ -1,0 +1,6 @@
+{
+  "Name": "WhatsAppBulkSend",
+  "ProjectType": "Process",
+  "Description": "WhatsAppBulkSend",
+  "MainFile": "Main.xaml"
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Kz5euqEuRUmZkWs1XLrofQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="web.whatsapp.com" CVScreenId="afb504f6-0d46-40f5-910d-890464591223" CvElementArea="93, 160, 368, 40" CvType="InputBox" DesignTimeRectangle="141, 171, 321, 20" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='_r_t_' tag='INPUT' /&gt;" Guid="20a9c0b5-88c8-450b-a1ab-cfced39a14d2" ScopeSelectorArgument="&lt;html app='chrome.exe' title='(19) WhatsApp Business' /&gt;" SearchSteps="Selector, CV" Version="V8" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="afb504f6-0d46-40f5-910d-890464591223" CvElementArea="383, 113, 22, 27" CvType="Icon" DesignTimeRectangle="382, 115, 24, 24" ElementType="Container" FuzzySelectorArgument="&lt;webctrl type='' tag='SPAN' class='xxk0z11 xvy4d1p' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:text='ic-more-vert' /&gt;" Guid="f99821e2-19f8-427a-ac60-975dbac89d55" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADmSURBVEhL1ZU7CoNQEEVTuwXdgJ3a2frDDy5XFFGs3YTYWoidndygEAkDEyaSB+aAzTvFgXkfH1DMgy78mnsF5nnGsix0+SPiQNu20HUdhmGg6zqqWcSBLMugadrx5XlONYs4EEXRGUiShGoWcaBpGriuC9u2UZYl1SziwM40TRjHEdu2UcXyVeAK4kBVVcfs982u65pqFnHA87xzk8MwpJrlPoHXiNI0VTOiq4gD+9EchkHdMS2KApZlwXEcNRft/amI45hqFnHA9/0zEAQB1SziQN/3ME1T3XO9s66ruh/OVf4/8ARQLZLP1r3unwAAAABJRU5ErkJggg==" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="4df1373ba3d2cdcbca42c3e191893974.jpg" xmlns="">0mBFOqYHzw0GhGgvRs-lFwg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

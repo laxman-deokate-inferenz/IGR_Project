@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Pb_kEag0T0GBaB_bblHUBg" Reference="q-cv-y4mSESjSFDGWyXq3w/_r9F3OvtnkOtfvtdlG8cpg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="web.whatsapp.com" CVScreenId="5cbc0082-9b90-4ad4-a238-0fed1c15a70b" DesignTimeRectangle="514, 642, 828, 22" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='P' /&gt;" Guid="dbb1189b-3bca-4f95-bb46-1ca83e2c3f44" ScopeSelectorArgument="&lt;html app='chrome.exe' title='(16) WhatsApp Business' /&gt;" SearchSteps="Selector" Version="V8" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="eefb4c1578451f9f562c1ccd8440979d.jpg" xmlns="">0xOG3n9eYtk-COX5kZj4GQg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

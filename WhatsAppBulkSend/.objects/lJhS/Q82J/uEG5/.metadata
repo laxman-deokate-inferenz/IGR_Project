@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome ChristmasMessage.png (1254×1254)",
+  "Type": "Screen",
+  "Id": "uEG5q4oItEe9T8k-9LRfxg",
+  "Reference": "q-cv-y4mSESjSFDGWyXq3w/uEG5q4oItEe9T8k-9LRfxg",
+  "ParentRef": "q-cv-y4mSESjSFDGWyXq3w/Q82JGEcSgkyLpEChOAan7g",
+  "Created": "2026-12-26T09:00:03.7509727Z",
+  "Updated": "2026-12-26T09:00:03.7509727Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

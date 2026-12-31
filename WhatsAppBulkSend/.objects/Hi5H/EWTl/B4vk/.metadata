@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome (16) WhatsApp Business",
+  "Type": "Screen",
+  "Id": "B4vkLaWEGkGN_dGAQl2nAQ",
+  "Reference": "q-cv-y4mSESjSFDGWyXq3w/B4vkLaWEGkGN_dGAQl2nAQ",
+  "ParentRef": "q-cv-y4mSESjSFDGWyXq3w/EWTlE5x530ao4UErq5w14Q",
+  "Created": "2026-12-26T09:02:01.3812943Z",
+  "Updated": "2026-12-26T09:02:01.3812943Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

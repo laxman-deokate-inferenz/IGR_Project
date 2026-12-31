@@ -1,0 +1,14 @@
+﻿{
+  "Name": "DIV",
+  "Type": "Element",
+  "TaxonomyType": "Table",
+  "Id": "zIMY0GPHi0WBBeYBqNMiRg",
+  "Reference": "q-cv-y4mSESjSFDGWyXq3w/zIMY0GPHi0WBBeYBqNMiRg",
+  "ParentRef": "q-cv-y4mSESjSFDGWyXq3w/_V_Vm7TumkCyFoPrj1lqZg",
+  "Created": "2026-12-29T11:10:15.9597176Z",
+  "Updated": "2026-12-29T11:10:15.9597176Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

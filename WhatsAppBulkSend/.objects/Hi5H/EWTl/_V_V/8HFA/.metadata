@@ -1,0 +1,14 @@
+﻿{
+  "Name": "ic-favorite",
+  "Type": "Element",
+  "TaxonomyType": "Container",
+  "Id": "8HFAChc7DUe4dHAzRmuwSw",
+  "Reference": "q-cv-y4mSESjSFDGWyXq3w/8HFAChc7DUe4dHAzRmuwSw",
+  "ParentRef": "q-cv-y4mSESjSFDGWyXq3w/_V_Vm7TumkCyFoPrj1lqZg",
+  "Created": "2026-12-29T08:48:58.6934724Z",
+  "Updated": "2026-12-29T08:48:58.6934724Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

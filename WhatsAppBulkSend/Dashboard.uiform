@@ -1,0 +1,47 @@
+﻿{
+  "Metadata": {
+    "Id": "301ace7d-4ebd-457c-8872-3c466e1b9cd4",
+    "Kind": "FormIo"
+  },
+  "DesignProperties": {
+    "Title": "NewForm",
+    "Theme": "Default",
+    "ShowInTaskbar": true,
+    "ShowMargin": true,
+    "CustomStyle": ""
+  },
+  "Data": {
+    "components": [
+      {
+        "label": "RA Contacts",
+        "tableView": false,
+        "key": "chkRA",
+        "type": "checkbox",
+        "input": true
+      },
+      {
+        "label": "General",
+        "tableView": false,
+        "key": "chkGeneral",
+        "type": "checkbox",
+        "input": true
+      },
+      {
+        "label": "Groups",
+        "tableView": false,
+        "key": "chkGroups",
+        "type": "checkbox",
+        "input": true,
+        "defaultValue": false
+      },
+      {
+        "type": "button",
+        "label": "Submit",
+        "key": "submit",
+        "disableOnInvalid": true,
+        "input": true,
+        "tableView": false
+      }
+    ]
+  }
+}

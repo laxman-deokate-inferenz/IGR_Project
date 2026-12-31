@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT _r_t_",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "nEJVDP-JkUOsy7PdAoW44g",
+  "Reference": "q-cv-y4mSESjSFDGWyXq3w/nEJVDP-JkUOsy7PdAoW44g",
+  "ParentRef": "q-cv-y4mSESjSFDGWyXq3w/ISC1uPJfcUGRpGNJKzEkFg",
+  "Created": "2026-12-26T14:01:39.6262346Z",
+  "Updated": "2026-12-26T14:01:39.6262346Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
